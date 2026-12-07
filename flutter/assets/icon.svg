@@ -1,1 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" viewBox="66.993 897.484 26 26"><linearGradient id="a" x1=".148" x2=".845" y1=".851" y2=".154" gradientTransform="matrix(26.301 0 0 26.331 90.674 911.757)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0071ff"/><stop offset="1" stop-color="#00bfe1"/></linearGradient><defs><linearGradient xlink:href="#a" id="b" x1=".148" x2=".845" y1=".851" y2=".154" gradientTransform="matrix(26.00048 0 0 25.99935 66.993 897.485)" gradientUnits="userSpaceOnUse"/></defs><path fill="url(#b)" d="m89.318 903.552-2.135 2.122c-.376.337-.558.879-.347 1.337 1.422 2.976.882 6.524-1.452 8.856-2.335 2.331-5.887 2.87-8.866 1.449-.439-.197-.954-.03-1.292.312l-2.17 2.167a1.154 1.154 0 0 0 .208 1.81 13.005 13.005 0 0 0 15.91-1.912 12.97 12.97 0 0 0 1.956-15.887 1.154 1.154 0 0 0-1.812-.254zm-18.467-2.305a12.969 12.969 0 0 0-2.02 15.885 1.154 1.154 0 0 0 1.812.254l2.124-2.11c.385-.336.572-.884.359-1.348-1.423-2.976-.884-6.524 1.451-8.856 2.334-2.332 5.887-2.871 8.866-1.45.434.194.942.033 1.281-.3l2.182-2.18a1.152 1.152 0 0 0-.208-1.81 13.009 13.009 0 0 0-15.893 1.973z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+<title id="title">Красный дисковый телефон</title>
+<defs>
+ <linearGradient id="handset" x1="30%" y1="12%" x2="60%" y2="80%"><stop stop-color="#ff9181"/><stop offset=".24" stop-color="#ff2919"/><stop offset=".53" stop-color="#e30600"/><stop offset="1" stop-color="#8c0d07"/></linearGradient>
+ <linearGradient id="caps" x2=".25" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#66d3e7"/><stop offset=".4" stop-color="#009dc2"/><stop offset="1" stop-color="#00516b"/></linearGradient>
+ <linearGradient id="case" x1="0" y1="0" x2="1" y2=".7" gradientUnits="objectBoundingBox"><stop stop-color="#ff6a52"/><stop offset=".23" stop-color="#ed1004"/><stop offset=".75" stop-color="#ab130a"/><stop offset=".9" stop-color="#ed281d"/><stop offset="1" stop-color="#ff8672"/></linearGradient>
+ <linearGradient id="face" x1="0" y1="1" x2=".8" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#ff9a85"/><stop offset=".22" stop-color="#ff301f"/><stop offset=".52" stop-color="#dd1005"/><stop offset="1" stop-color="#a1130c"/></linearGradient>
+ <linearGradient id="dial" x2=".2" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffe1d9"/><stop offset="1" stop-color="#dba39b"/></linearGradient>
+ <linearGradient id="center" x2=".3" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#141619"/><stop offset=".65" stop-color="#080a0b"/><stop offset="1" stop-color="#656569"/></linearGradient>
+</defs>
+<path d="M98 246C76 223 35 265 22 313 1 393 67 403 176 371" fill="none" stroke="#303034" stroke-width="17" stroke-linecap="round"/>
+<path d="M96 241C76 220 35 264 22 313 1 393 67 403 176 371" fill="none" stroke="#6b6868" stroke-width="21" stroke-linecap="round" stroke-dasharray="1 10"/>
+<path d="M210 248c10-24 28-39 54-40 28 12 68 13 98 0 28 1 48 13 61 42 15 34 34 88 38 128 4 29-13 53-31 68-8 6-21 8-39 8H236c-22 0-36-3-47-16-17-20-26-39-21-66 8-43 24-91 42-124Z" fill="url(#case)"/>
+<path d="M210 249c13-29 33-39 54-41 28 12 68 13 98 0 25 1 47 14 57 40 10 27 20 64 16 97-4 31-30 44-65 46H255c-32 0-54-14-58-35-6-28 0-76 13-107Z" fill="url(#face)"/>
+<path d="M198 339c-1 25 15 45 51 50h123c35-2 59-16 63-45" fill="none" stroke="#ff9c88" stroke-opacity=".6" stroke-width="3"/>
+<ellipse cx="315" cy="293" rx="86" ry="60" fill="#82120b"/>
+<ellipse cx="315" cy="286" rx="85" ry="58" fill="url(#dial)"/>
+<g fill="#8f2018" stroke="#b9675b" stroke-width="2">
+<ellipse cx="370" cy="262" rx="15" ry="10"/><ellipse cx="347" cy="249" rx="15" ry="10"/>
+<ellipse cx="315" cy="244" rx="15" ry="10"/><ellipse cx="285" cy="250" rx="15" ry="10"/>
+<ellipse cx="261" cy="264" rx="15" ry="10"/><ellipse cx="250" cy="284" rx="15" ry="10"/>
+<ellipse cx="257" cy="305" rx="15" ry="10"/><ellipse cx="280" cy="321" rx="15" ry="10"/>
+<ellipse cx="314" cy="327" rx="15" ry="10"/>
+</g>
+<ellipse cx="314" cy="283" rx="42" ry="28" fill="url(#center)" stroke="#fff1e8" stroke-width="2"/>
+<path d="M87 249c-13-32-6-61 22-90C185 84 317 43 417 40c58-2 93 20 92 60l-115 15c-15-23-33-30-62-25-47 8-103 31-132 61-14 14-13 29-13 42L90 257Z" fill="url(#handset)"/>
+<path d="M94 251c-17-18-12-55 12-73 25-17 60-14 80 9l1 8-97 62Z" fill="#fc2c1b" opacity=".45"/>
+<path d="M387 101c11-29 36-48 62-46 34 1 58 18 60 45l-115 15Z" fill="#ff3824" opacity=".47"/>
+<path d="M90 255l97-64v42c-14 15-46 36-69 46-13-4-23-13-28-24Zm304-142 115-16c4 14 0 29-7 37-18 7-53 11-77 12Z" fill="url(#caps)"/>
+<path d="M101 171C178 93 316 44 417 43c38-1 63 7 78 24" fill="none" stroke="#ffb0a0" stroke-opacity=".72" stroke-width="4" stroke-linecap="round"/>
+</svg>
