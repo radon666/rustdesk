@@ -10,6 +10,7 @@ rust-version = "1.75"
 
 [lib]
 name = "librustdesk"
+path = "src/lib.rs"
 crate-type = ["cdylib", "staticlib", "rlib"]
 
 [[bin]]
