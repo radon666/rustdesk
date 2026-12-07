@@ -1,20 +1,16 @@
 [package]
 name = "rustdesk"
-version = "1.5.3"
-authors = ["RD <radon666@bk.ru>"]
+version = "1.5.4"
+authors = ["rustdesk <info@rustdesk.com>"]
 edition = "2021"
 build= "build.rs"
-description = "Remote Desktop"
+description = "RustDesk Remote Desktop"
 default-run = "rustdesk"
 rust-version = "1.75"
 
 [lib]
-name = "rustdesk"
+name = "librustdesk"
 crate-type = ["cdylib", "staticlib", "rlib"]
-
-[[bin]]
-name = "rustdesk"
-path = "src/main.rs"
 
 [[bin]]
 name = "naming"
