@@ -27,15 +27,15 @@ int APIENTRY wWinMain(_In_ HINSTANCE instance, _In_opt_ HINSTANCE prev,
   if (auto result = service_control::HandleCommand(command_line)) {
     return static_cast<int>(*result);
   }
-  HINSTANCE hInstance = LoadLibraryA("lib.dll");
+  HINSTANCE hInstance = LoadLibraryA("librustdesk.dll");
   if (!hInstance)
   {
     std::cout << "Failed to load lib.dll." << std::endl;
     return EXIT_FAILURE;
   }
-  FUNC__CORE_MAIN _core_main =
-      (FUNC__CORE_MAIN)GetProcAddress(hInstance, "_core_main_args");
-  if (!_core_main)
+  FUNC_RUSTDESK_CORE_MAIN rustdesk_core_main =
+    (FUNC_RUSTDESK_CORE_MAIN)GetProcAddress(hInstance, "rustdesk_core_main_args");
+  if (!rustdesk_core_main) 
   {
     std::cout << "Failed to get rustdesk_core_main." << std::endl;
     return EXIT_FAILURE;
