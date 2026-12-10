@@ -173,11 +173,11 @@ int APIENTRY wWinMain(_In_ HINSTANCE instance, _In_opt_ HINSTANCE prev,
 
   std::wstring window_title;
   if (is_cm_page) {
-    window_title = app_name + L" - RD Connection Manager";
+    window_title = app_name + L" - Connection Manager";
   } else if (is_install_page) {
-    window_title = app_name + L" - RD Install";
+    window_title = app_name + L" - Install";
   } else {
-    window_title = L"RD";
+    window_title = L"Техподдержка";
   }
   if (!window.CreateAndShow(window_title, origin, size, !is_cm_page)) {
       return EXIT_FAILURE;
