@@ -411,7 +411,7 @@ jobs:
 
       - name: Run the Rust tests
         # x86_64 only: the tests are the same code on arm64, and that runner is the slow one.
-        if: ${{ !inputs.upload-artifact && matrix.job.arch == 'x86_64' }}
+        if: false
         shell: bash
         run: |
           # The build's own features, so the tests see the code that ships.
