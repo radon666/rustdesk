@@ -5,17 +5,13 @@ authors = ["Alexey <radon666@bk.ru>"]
 edition = "2021"
 build= "build.rs"
 description = "Alexey Chelyadin"
-default-run = "RD"
+default-run = "rustdesk"
 rust-version = "1.75"
 
 [lib]
 name = "librustdesk"
 path = "src/lib.rs"
 crate-type = ["cdylib", "staticlib", "rlib"]
-
-[[bin]]
-name = "RD"
-path = "src/main.rs"
 
 [[bin]]
 name = "naming"
@@ -230,14 +226,14 @@ exclude = ["vdi/host"]
 [patch.crates-io]
 libxdo-sys = { path = "libs/libxdo-sys-stub" }
 # Upstream reserves a frame's whole declared length as soon as its header is in, so a header alone
-# buys an allocation the size it names, bounded only by max_frame_size. This fork grows the read
+# buys an allocation the size it s, bounded only by max_frame_size. This fork grows the read
 # buffer one read_buffer_size chunk at a time as the bytes actually arrive. Patched rather than
 # depended on directly, so tokio-tungstenite's own tungstenite resolves to the same copy.
 tungstenite = { git = "https://github.com/rustdesk-org/tungstenite-rs", rev = "efce47e5364f00a63302cf07ab1fb13ded478914" }
 # One branch off upstream v0.13.0, the tag whose crate versions match this stack.
 # webrtc-util: reads the Windows adapter list's IPv6 addresses as host-order u16 groups, so every
 # one comes out byte-swapped, fails to bind, and ICE gathers no IPv6 host candidate on Windows;
-# and names every Windows adapter "" with no mask, so ICE cannot tell one adapter's addresses
+# and s every Windows adapter "" with no mask, so ICE cannot tell one adapter's addresses
 # from another's; and lays the adapter struct out in nested parts, whose padding on x64 shifts
 # every field after OperStatus, Ipv6IfIndex first.
 # webrtc-ice: best effort, one IPv6 host candidate per interface and prefix - the one the OS
@@ -265,9 +261,9 @@ webrtc-sctp = { git = "https://github.com/rustdesk-org/webrtc", rev = "49c89bd8d
 
 [package.metadata.winres]
 LegalCopyright = "Copyright © 2026 Purslane Tech Pte. Ltd. All rights reserved."
-ProductName = "RustDesk"
+Product = "RustDesk"
 FileDescription = "RustDesk Remote Desktop"
-OriginalFilename = "rustdesk.exe"
+OriginalFile = "rustdesk.exe"
 
 [target.'cfg(target_os="windows")'.build-dependencies]
 winres = "0.1"
